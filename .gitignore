@@ -1,0 +1,28 @@
+# Dependencies (matches both directories and symlinks)
+node_modules
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist
+build
+.vite
+coverage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Private keys & certificates
+*.key
+*.pem
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
