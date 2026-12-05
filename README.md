@@ -96,3 +96,26 @@ Serve the built `frontend/dist` and proxy `/api` and `/uploads` to the backend u
 - `/api/data` — Reference & lookup data
 - `/api/reports` — Authenticated CRUD operations for activity reports
 - `/api/public` — Publicly accessible report endpoints
+
+## Screenshots
+
+### Home
+![Home](screenshots/01_home.png)
+
+### After Login
+![After Login](screenshots/02_after_login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/03_admin_dashboard.png)
+
+### Reports
+![Reports](screenshots/04_reports.png)
+
+### Create Report
+![Create Report](screenshots/05_create_report.png)
+
+### View Report
+![View Report](screenshots/06_view.png)
+
+### Read Full Report
+![Read Full Report](screenshots/07_read_full_report.png)
